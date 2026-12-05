@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #ece7fa;
+  --foreground: #1e1b4b;
 }
 
 @theme inline {
@@ -12,15 +12,51 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+body {
+  background-color: #ebe6fa;
+  background-image:
+    radial-gradient(circle at 15% 15%, rgba(255, 255, 255, 0.85) 0%, transparent 45%),
+    radial-gradient(circle at 85% 80%, rgba(196, 181, 253, 0.45) 0%, transparent 50%),
+    linear-gradient(135deg, #f5f2ff 0%, #e4dcf8 50%, #dcd2f6 100%);
+  background-attachment: fixed;
+  color: #1e1b4b;
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.champions-panel {
+  background: linear-gradient(180deg, rgba(96, 91, 178, 0.92) 0%, rgba(76, 71, 152, 0.94) 100%);
+  border: 1.5px solid rgba(255, 255, 255, 0.45);
+  box-shadow: 0 12px 32px -8px rgba(49, 46, 129, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.champions-card-white {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f2fc 100%);
+  border: 1.5px solid rgba(199, 210, 254, 0.9);
+  box-shadow: 0 4px 12px rgba(49, 46, 129, 0.1);
+}
+
+.champions-active-lime {
+  background: linear-gradient(90deg, #d9f92b 0%, #c5ea16 100%);
+  border: 2px solid #f7fee7;
+  box-shadow: 0 6px 18px rgba(132, 204, 22, 0.35);
+  color: #1a2e05;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(99, 102, 241, 0.08);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(79, 70, 229, 0.6);
 }
